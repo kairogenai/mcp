@@ -1,0 +1,43 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.kairogenai/kairogen",
+  "title": "KAIROGEN 4K Image, Video & Marketing Recipes MCP",
+  "description": "53 4K image, video & audio models + 43 marketing recipes in your own Claude, ChatGPT & Cursor.",
+  "version": "1.0.0",
+  "websiteUrl": "https://kairogen.ai",
+  "repository": {
+    "url": "https://github.com/kairogenai/mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.kairogen.ai/mcp"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.kairogen.ai/openai/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "homepage": "https://kairogen.ai/receitas",
+      "profiles": {
+        "standard": {
+          "url": "https://mcp.kairogen.ai/mcp",
+          "clients": [
+            "Claude",
+            "Claude Code",
+            "Cursor",
+            "Windsurf",
+            "Antigravity"
+          ]
+        },
+        "openai": {
+          "url": "https://mcp.kairogen.ai/openai/mcp",
+          "clients": ["ChatGPT Apps", "ChatGPT Custom Connectors"]
+        }
+      }
+    }
+  }
+}
