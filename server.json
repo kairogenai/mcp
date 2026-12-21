@@ -3,8 +3,25 @@
   "name": "io.github.kairogenai/kairogen",
   "title": "KAIROGEN 4K Image, Video & Marketing Recipes MCP",
   "description": "53 4K image, video & audio models + 43 marketing recipes in your own Claude, ChatGPT & Cursor.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://kairogen.ai",
+  "icons": [
+    {
+      "src": "https://kairogen.ai/icons/icon-192x192.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    },
+    {
+      "src": "https://kairogen.ai/icons/icon-96x96.png",
+      "mimeType": "image/png",
+      "sizes": ["96x96"]
+    },
+    {
+      "src": "https://kairogen.ai/icons/icon-48x48.png",
+      "mimeType": "image/png",
+      "sizes": ["48x48"]
+    }
+  ],
   "repository": {
     "url": "https://github.com/kairogenai/mcp",
     "source": "github"
